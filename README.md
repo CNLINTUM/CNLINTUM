@@ -4,8 +4,10 @@
 
 I build world models that tell a robot how things will move, before they move.
 
-<img src="assets/tum.svg" height="18" alt="TUM logo">&nbsp;&nbsp;**Technical University of Munich**, M.Sc. Robotics, Cognition, Intelligence<br>
-<img src="assets/dut.png" height="30" align="middle" alt="Dalian University of Technology emblem">&nbsp;&nbsp;**Dalian University of Technology**, B.Eng. Process Equipment and Control Engineering
+<p>
+<a href="https://www.tum.de/en/"><img src="assets/edu_tum.png" width="49%" alt="Technical University of Munich, M.Sc. Robotics, Cognition, Intelligence"></a>
+<a href="https://en.dlut.edu.cn/"><img src="assets/edu_dut.png" width="49%" alt="Dalian University of Technology, B.Eng. Process Equipment and Control Engineering"></a>
+</p>
 
 ## PIVI: don’t render the future, ask it
 
